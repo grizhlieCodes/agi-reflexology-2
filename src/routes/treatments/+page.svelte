@@ -57,9 +57,7 @@
 			</div>
 			<div>
 				<Text type="p" style="paraBase">Please view the treatments I offer.</Text>
-				<Text type="p" style="paraBase"
-					>Every link will take you to a corresponding Fresha link for the service.</Text
-				>
+				<Text type="p" style="paraBase">Click a treatment to see booking options.</Text>
 			</div>
 		</div>
 
@@ -96,13 +94,15 @@
 		</div> -->
 
 			<!-- ! Price Cards -->
-			<div class="flex flex-wrap justify-center gap-4 md:gap-8 supports-[display:grid]:xl:grid supports-[display:grid]:xl:grid-cols-3">
+			<div
+				class="flex flex-wrap justify-center gap-4 md:gap-8 supports-[display:grid]:xl:grid supports-[display:grid]:xl:grid-cols-3"
+			>
 				{#each t.aval_price_cards as pc (pc.id)}
 					<div
 						in:receive={{ key: pc.id }}
 						out:send={{ key: pc.id }}
 						animate:flip={{ duration: 200 }}
-						class="h-full *:h-full max-w-88"
+						class="h-full max-w-88 *:h-full"
 					>
 						<PriceCard {...pc} class=""></PriceCard>
 					</div>

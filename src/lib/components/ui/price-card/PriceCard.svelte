@@ -81,7 +81,7 @@
 		{/if}
 
 		{#if button}
-			<PriceCardFooter {button}></PriceCardFooter>
+			<PriceCardFooter {button} {title}></PriceCardFooter>
 		{/if}
 	</article>
 {:else}
@@ -103,7 +103,7 @@
 		{/if}
 
 		{#if button}
-			<PriceCardFooter {button}></PriceCardFooter>
+			<PriceCardFooter {button} {title}></PriceCardFooter>
 		{/if}
 	</article>
 {/if}

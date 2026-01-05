@@ -17,8 +17,7 @@ export const price_cards: pc.PriceCard[] = [
 		location_name: 'Agi\s Studio: Burnham',
 		button: {
 			content: 'Book Treatment',
-			icon: null,
-			href: 'https://www.fresha.com/a/agi-reflexology-burnham-25-hall-meadow-vsdu68y7/booking?offerItems=sv:23278970'
+			icon: null
 		},
 		location_type: { name: 'on_location', label: 'On Location' },
 		locations: ['burnham'],
@@ -36,8 +35,7 @@ export const price_cards: pc.PriceCard[] = [
 		location_name: 'Agi\s Studio: Burnham',
 		button: {
 			content: 'Book Treatment',
-			icon: null,
-			href: 'https://www.fresha.com/a/agi-reflexology-burnham-25-hall-meadow-vsdu68y7/booking?offerItems=sv:23279001'
+			icon: null
 		},
 		location_type: { name: 'on_location', label: 'On Location' },
 		locations: ['burnham'],
@@ -55,8 +53,7 @@ export const price_cards: pc.PriceCard[] = [
 		location_name: 'Agi\s Studio: Burnham',
 		button: {
 			content: 'Book Treatment',
-			icon: null,
-			href: 'https://www.fresha.com/a/agi-reflexology-burnham-25-hall-meadow-vsdu68y7/booking?offerItems=sv:23279059'
+			icon: null
 		},
 		location_type: { name: 'on_location', label: 'On Location' },
 		locations: ['burnham'],
@@ -74,8 +71,7 @@ export const price_cards: pc.PriceCard[] = [
 		location_name: 'Home Visit',
 		button: {
 			content: 'Book Treatment',
-			icon: null,
-			href: 'https://www.fresha.com/a/agi-reflexology-burnham-25-hall-meadow-vsdu68y7/booking?offerItems=sv:23279120'
+			icon: null
 		},
 		location_type: { name: 'home_visit', label: 'Home Visit' },
 		locations: ['beaconsfield', 'bisham', 'bourne_end', 'cookham', 'farnham_common', 'forty_green', 'hedgerley', 'maidenhead', 'marlow', 'penn', 'stoke_poges', 'taplow', 'woodburn_green'],
@@ -93,8 +89,7 @@ export const price_cards: pc.PriceCard[] = [
 		location_name: 'Home Visit',
 		button: {
 			content: 'Book Treatment',
-			icon: null,
-			href: 'https://www.fresha.com/a/agi-reflexology-burnham-25-hall-meadow-vsdu68y7/booking?offerItems=sv:23279160'
+			icon: null
 		},
 		location_type: { name: 'home_visit', label: 'Home Visit' },
 		locations: ['beaconsfield', 'bisham', 'bourne_end', 'cookham', 'farnham_common', 'forty_green', 'hedgerley', 'maidenhead', 'marlow', 'penn', 'stoke_poges', 'taplow', 'woodburn_green'],
@@ -112,8 +107,7 @@ export const price_cards: pc.PriceCard[] = [
 		location_name: 'Home Visit',
 		button: {
 			content: 'Book Treatment',
-			icon: null,
-			href: 'https://www.fresha.com/a/agi-reflexology-burnham-25-hall-meadow-vsdu68y7/booking?offerItems=sv:23279213'
+			icon: null
 		},
 		location_type: { name: 'home_visit', label: 'Home Visit' },
 		locations: ['beaconsfield', 'bisham', 'bourne_end', 'cookham', 'farnham_common', 'forty_green', 'hedgerley', 'maidenhead', 'marlow', 'penn', 'stoke_poges', 'taplow', 'woodburn_green'],
