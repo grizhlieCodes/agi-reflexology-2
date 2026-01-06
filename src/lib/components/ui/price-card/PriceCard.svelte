@@ -54,6 +54,7 @@
 		}
 	});
 
+	// test
 	// $inspect(locationBadgesForCard);
 
 	// $inspect(infoUnlocked && additional_info_badges && additional_info_badges.length > 0);
